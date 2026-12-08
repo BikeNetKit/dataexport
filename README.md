@@ -1,8 +1,12 @@
 # Bike Net Kit / Data export
 
-Auxiliary [scripts](scripts/) for exporting data about all BikeNetKit packages, which is only needed once as preparation for the interactive visualization platform.
+Auxiliary [scripts](scripts/) for exporting data about all BikeNetKit packages, which is only needed once as preparation for the interactive visualization platform:
 
-**Exported data:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24969206.svg)](https://doi.org/10.5281/zenodo.24969206)
+**1. OpenStreetMap data, for running BikeNetKit offline:**  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22271228.svg)](https://doi.org/10.5281/zenodo.22271228)
+
+**2. Exported data from BikeNetKit, to upload to the bikenetkit.org server:**  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24969206.svg)](https://doi.org/10.5281/zenodo.24969206)
 
 ## Setup
 Installation with [`Pixi`](https://pixi.prefix.dev/latest/) is fastest and most stable:
@@ -37,7 +41,6 @@ and then run the setup again.
 
 ```
 ├── cities           <- Exported and meta city data
-├── dataexports      <- Exported data sets
 ├── scripts          <- Export scripts
 ├── environment.yml  <- Environment file
 ```
