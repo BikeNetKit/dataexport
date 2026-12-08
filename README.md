@@ -1,7 +1,8 @@
 # Bike Net Kit / Data export
 
-Auxiliary [scripts](scripts/) for exporting data about all BikeNetKit packages, and [exported data](dataexports/), which is only needed once as preparation for the interactive visualization platform.
+Auxiliary [scripts](scripts/) for exporting data about all BikeNetKit packages, which is only needed once as preparation for the interactive visualization platform.
 
+**Exported data:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24969207.svg)](https://doi.org/10.5281/zenodo.24969207)
 
 ## Setup
 Installation with [`Pixi`](https://pixi.prefix.dev/latest/) is fastest and most stable:
