@@ -79,15 +79,7 @@ with open(STATUS_FILE, "a", encoding="utf-8") as f:
 
 # Create environment.yaml
 subprocess.run(
-        f'conda env export --no-builds | grep -v "^prefix: " > {datestring}/environment.yaml',
-        shell = True,
-        text = True
-    )
-
-print("afterwards, run in the folder:")
-print("rm *street*")
-print("rm *kamenetspodolsky*")
-print("rm *soligorsk*")
-print("rm *makijivka*")
-print("rm *horlivka*")
-print("rm *alchevsk*")
+    f'conda env export --no-builds | grep -v "^prefix: " > {datestring}/environment.yaml',
+    shell = True,
+    text = True
+)

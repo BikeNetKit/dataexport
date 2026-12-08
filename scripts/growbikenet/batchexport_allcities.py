@@ -4,7 +4,7 @@ Script for exporting some growbikenet data for multiple cities.
 
 import pandas as pd
 import os
-from growbikenet.functions import slugify
+from growbikenet.utils import slugify
 import subprocess
 import time
 import numpy as np
@@ -14,7 +14,7 @@ import growbikenet as gbn
 print("growbikenet version: "+gbn.__version__)
 
 # Import the list of cities
-df = pd.read_csv('../../cities/development/european_addition1.csv', 
+df = pd.read_csv('../../cities/meta/cities.csv', 
                    sep = ';',)
 IMPORT_PATH = '/Users/mszell/Tresorit/bikenetkitshare/'
 

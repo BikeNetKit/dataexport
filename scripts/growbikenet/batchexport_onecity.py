@@ -49,7 +49,7 @@ export_existing_network_spacings = [None, 'auto'] # Full array: [None, 'auto']
 # Main
 import growbikenet as gbn
 import sys
-from growbikenet.functions import slugify
+from growbikenet.utils import slugify
 from growbikenet import settings
 from growbikenet import constants
 import os
